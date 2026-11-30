@@ -122,4 +122,21 @@ Nov 26
 - [ ] rec, play, stop, reset, overdub, erase and clear as pad buttons
 
 Nov 27
-- [ ] realized I could use gate to route cc messages instead of 
+- [ ] realized I could use gate to route cc messages instead of - [ ] worrying about changing midi channels. 
+- [ ] encapsulated looper with receive inlets for cc
+- [ ] can’t figure out a clean way to control LED messages, its a mess
+- [ ] no trapezoid fade ins means it clicky and glitchy but for now its kind of cool, maybe will redo it with a master crossfade knob
+
+Nov 28
+- [ ] added in a send to gigaverb
+- [ ] added in feq shifter to each looper on cc knob
+- [ ] gate is working, each row button now controls send for loop row
+- [ ] knobs do volume, pitch, verb, freq shift
+- [ ] may add in a send to tanh distortion later
+
+Nov 29
+- [ ] it works and is lots of fun
+- [ ] mic is a great option
+- [ ] sounds cool and a bit glitchy through speakers
+- [ ] in future needs a way to use the screen to identify knob functions
+
