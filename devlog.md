@@ -80,4 +80,46 @@ Nov 14
 - [ ] Now back to working on looper, will investigate groove~ based loop. Not sure if I want 4 channels at same time or 4 unsynced loops. Best would be a sync/unsync button but…..
 - [ ] looking at the looper graawaa created for Geoff Kaiser in 2014, has some errors now that may be beyond me, also codebox….
 - [ ] 
+Nov 18
+- [ ] The noise test works, can add it to looper to confirm audio works
+- [ ] rnbo looper pedal imported, has basic functionality though small buffer for now. 
+- [ ] Feedback issues with mic input for testing but that’s ok for now
+- [ ] Occasionally overdub freezes output in feedback loop
+- [ ] 
 
+Nov 20
+- [ ] Moved  rnbo pedal looper to Building Live Loopers in Max chapter 7-5. Which does a rnbo looper
+- [ ] Wasted a day with sel to filter midi inputs. It appears sel doesn’t like non consecutive numbers. I think.
+having issues trying to figure out what the message ‘reset’ is in gen. Console gives me an error if I use it and the looper won’t work without it.
+
+Nov 22
+- [ ] on to looper test 7, with multiple versions updated to test
+- [ ] figured out ‘reset’ message into gen is correct even though I get errors in console. Looper works.
+- [ ] Overdub $1 works for overdubbing
+
+Nov 23
+- [ ] Basics are working, now considering what buttons are really needed. 
+- [ ] Record/play
+- [ ] stop/play or stop/reset?
+- [ ] reset?
+- [ ] direction 
+- [ ] overdub
+- [ ] kill overdub to insert silence?
+
+Nov 24
+- [ ] Don’t use Kaiser looper patch
+- [ ] ‘reset’ is a message to avoid
+- [ ] test looper 2 with codebox in laptop
+- [ ] looper 8 works
+- [ ] looper 8.1 adds better controls
+- [ ] looper 8.2 adds overdub/erase through poke/peek
+- [ ] 
+
+Nov 26
+- [ ] rebuilt looper from RNBO pedal basics
+- [ ] added in poke to overdub along with an erase button
+- [ ] the interface takes too many buttons, but it works
+- [ ] rec, play, stop, reset, overdub, erase and clear as pad buttons
+
+Nov 27
+- [ ] realized I could use gate to route cc messages instead of 
