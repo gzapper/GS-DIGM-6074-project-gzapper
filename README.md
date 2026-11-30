@@ -12,3 +12,16 @@ Using the daisy desktop means making a case, which I would prefer to do out of w
 Balancing tanh saturation and feedback to create long form noise/industrial loop performances means balancing feedback and saturation on minute levels.
 
 Gen looper ideas are being sourced from RNBO patches along with Greg Taylor and Jeff Kaiser's building loopers book.
+
+
+Updated goals in realization
+
+Ableton Move is a good platform, battery, controllers, mic, speaker and multiuse.
+Can contribute more to the community than with a single use Daisy box, though maybe the larger fixed platform would be useful.
+
+Issues
+- master record doesn't work
+- random yellow LED in row three, button 2 that I can't track down.
+- glitchy is cool but adding in crossfades as an option would be good.
+- almost too many controllers now
+- 
