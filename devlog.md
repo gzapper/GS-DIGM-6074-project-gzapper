@@ -160,4 +160,9 @@ Dec 2 - after final presentation
  - [ ] Copying and pasting bits of the RNBO pedals package, then asking AI for answers on 'how to' was surprisingly way faster and better. Made me thing of what questions I had to ask and puzzle out the flowchart and methodology. Trying things over and over taught me basic keystrokes that sped things up. Taking a course on Max would make my patch way cleaner, its a mess.
  - [ ] That said, If I clean up the digital clicks (which at first I thought were glitchy cool until....) this thing will be super useful and fun to have around.
 
-
+Thoughts on self directed learning of Max
+ - [ ] Generating Time is an excellent source but didn't directly discuss looping
+ - [ ] The Kaiser book looked good but the examples didn't work without using 'reset', which Max kept saying it was illegal.
+ - [ ] Using Max help or Max examples sometimes answered questions but often left out missing details that a beginner like me needs
+ - [ ] I hate AI but getting it to answer specific questions 'how do I do a fade in/out', or 'how do I use poke to overdub' gave me instructions that were surprisingly clear for RNBO and gen. But there is no community
+ - [ ] Missing too many classes late in the project was bad, the one class with the comment that Kaiser's approach was wrong allowed me to abandon that model and through copying and pasting the RNBO pedal bits I could make it work way faster. That could have saved me weeks.
