@@ -140,3 +140,24 @@ Nov 29
 - [ ] sounds cool and a bit glitchy through speakers
 - [ ] in future needs a way to use the screen to identify knob functions
 
+Dec 2 - after final presentation
+- [ ] Should have shown powerpoint of development but wanted to take the full time on demo
+- [ ] When will I stop having more ideas about improvements?
+- [ ] - [ ] use one knob to do combo pitch and freq shift in subtle ways - aka Wakefield enharmonicity shift
+- [ ] add loop xfade from rnbo looper to smooth loop ends - gets problematic with overdub
+- [ ] add 10ms fade in and fade out to input triggered by rec and OB
+- [ ] tricky figuring out how to manage actions after record is hit, to stop recording and reset LED and record state, used [f 0] to turn off record and LED
+- [ ] maybe have all LED’s be on at all times to indicate pad functions (so many LED's to loadbang)
+- [ ] build master sync button - this is tricky. Maybe only let the top row function as sync. Hitting record resets buffer end so you could sync and keep sync'd only with overdub. I think
+- [ ] use onebang to control toggles? Not the solution I want
+- [ ] asking stupid AI now how to control the Move screen, might give me enough of a start to edit it to be able to label functions on the screen with actions. Also, now that I see how to do Lissajous with scope, would love to put a lissajous as the main screen until knobs and pads are hit
+- [ ] Might remove the pitch reset pad column and replace it with something that would be cool with pressure sensitive control - send to freeze? granular? Something subtle that wouldn't become too repetitive?
+
+ General thoughts
+ - [ ] Maybe I should have audited this course given my show commitments
+ - [ ] This is the first thing I've really built in Max, so much learning
+ - [ ] Jeff Kaiser's book ended up a long red herring. Couldn't figure out why it didn't work and copying existing loopers didn't teach me anything
+ - [ ] Copying and pasting bits of the RNBO pedals package, then asking AI for answers on 'how to' was surprisingly way faster and better. Made me thing of what questions I had to ask and puzzle out the flowchart and methodology. Trying things over and over taught me basic keystrokes that sped things up. Taking a course on Max would make my patch way cleaner, its a mess.
+ - [ ] That said, If I clean up the digital clicks (which at first I thought were glitchy cool until....) this thing will be super useful and fun to have around.
+
+
