@@ -1,4 +1,7 @@
-# GS-DIGM-6074-project-gzapper
+# GS-DIGM-6074-project-gzapper - now Blooper4
+
+Blooper4
+
 Electro Magnetic multi looper with saturation
 
 The goal is to create a noise looper using an Sonorus Objects Electro Magnetic mic as RF noise source into a quad looper with saturation and possible loop length adjustments on the fly.
@@ -21,7 +24,5 @@ Can contribute more to the community than with a single use Daisy box, though ma
 
 Issues
 - master record doesn't work
-- random yellow LED in row three, button 2 that I can't track down.
-- glitchy is cool but adding in crossfades as an option would be good.
-- almost too many controllers now
-- 
+- occasional feedback using overdub
+- screen parameters don't work
