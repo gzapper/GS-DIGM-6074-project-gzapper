@@ -2,7 +2,7 @@
 
 Blooper4
 
-Electro Magnetic multi looper with saturation
+4 channel asynchronous looper for Ableton Move
 
 The goal is to create a noise looper using an Sonorus Objects Electro Magnetic mic as RF noise source into a quad looper with saturation and possible loop length adjustments on the fly.
 The hardware will either be an Ableton Move, building in RNBO or with a Daisy, likely buying a prefab Daisy board (seed desktop unit, though pricey).
