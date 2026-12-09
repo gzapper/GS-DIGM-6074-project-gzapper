@@ -3,283 +3,264 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>INSERT YOUR TITLE HERE</title>
+    <title>Blooper4 - 4-Channel Asynchronous Looper for Ableton Move</title>
     <style>
-/* Reset default browser spacing */
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+        /* Reset & Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.6;
-    color: #333333;
-    background-color: #f4f4f9;
-}
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #1e293b;
+            background-color: #f1f5f9;
+        }
 
-/* Header Styling */
-.site-header {
-    background-color: #2c3e50;
-    color: #ffffff;
-    text-align: center;
-    padding: 2.5rem 1rem;
-}
+        /* Header Styling */
+        .site-header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 3.5rem 1.5rem;
+            border-bottom: 4px solid #f97316; /* Ableton-inspired warm accent */
+        }
 
-.site-header h1 {
-    font-size: 2.2rem;
-    margin-bottom: 0.5rem;
-}
+        .course-badge {
+            display: inline-block;
+            background-color: rgba(249, 115, 22, 0.2);
+            color: #fdba74;
+            border: 1px solid #f97316;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 1rem;
+        }
 
-/* Main Content Container */
-.container {
-    max-width: 800px;
-    margin: 2rem auto;
-    padding: 0 1.5rem;
-}
+        .site-header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
+        }
 
-section {
-    background: #ffffff;
-    padding: 2rem;
-    margin-bottom: 1.5rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-}
+        .site-header p {
+            font-size: 1.15rem;
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto;
+        }
 
-/* Headings and Paragraphs */
-h2 {
-    color: #2c3e50;
-    margin-bottom: 1rem;
-    font-size: 1.5rem;
-}
+        /* Main Content Container */
+        .container {
+            max-width: 840px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
 
-p {
-    margin-bottom: 1rem;
-}
+        section {
+            background: #ffffff;
+            padding: 2.25rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+        }
 
-p:last-child {
-    margin-bottom: 0;
-}
+        /* Headings and Paragraphs */
+        h2 {
+            color: #0f172a;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
 
-/* Responsive Image Styling */
-img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 6px;
-    margin-bottom: 0.75rem;
-}
+        p {
+            margin-bottom: 1.25rem;
+            color: #334155;
+        }
 
-.caption {
-    font-size: 0.9rem;
-    color: #666666;
-    font-style: italic;
-}
+        p:last-child {
+            margin-bottom: 0;
+        }
 
-/* Footer Styling */
-.site-footer {
-    text-align: center;
-    padding: 1.5rem;
-    color: #666666;
-    font-size: 0.9rem;
-}
-	</style>
+        /* Keyword Tags */
+        .keywords-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            list-style: none;
+            margin-top: 0.5rem;
+        }
+
+        .keywords-list li {
+            background-color: #e2e8f0;
+            color: #334155;
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 0.35rem 0.85rem;
+            border-radius: 6px;
+        }
+
+        /* Video Card Styling */
+        .video-link {
+            display: block;
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s ease;
+        }
+
+        .video-link:hover {
+            transform: translateY(-2px);
+        }
+
+        .video-link img {
+            width: 100%;
+            display: block;
+            margin-bottom: 0;
+            border-radius: 0;
+        }
+
+        .video-banner {
+            background-color: #0f172a;
+            color: #ffffff;
+            padding: 0.75rem 1rem;
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .video-banner span {
+            color: #f97316;
+        }
+
+        /* Image Gallery Styling */
+        .image-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .image-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 0.5rem;
+        }
+
+        figcaption {
+            font-size: 0.875rem;
+            color: #64748b;
+            font-style: italic;
+            text-align: center;
+        }
+
+        /* Footer Styling */
+        .site-footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
 </head>
 <body>
 
     <header class="site-header">
-        <h1>Blooper4 - 4 channel noisy looper for Ableton Move</h1>
-        <p>Built through Max, RNBO and gen.</p>
+        <div class="course-badge">DIGM 6074 Project</div>
+        <h1>Blooper4</h1>
+        <p>A 4-channel noisy, asynchronous looper for Ableton Move — built with Max, RNBO, and gen~.</p>
     </header>
 
     <main class="container">
-        <section class="content-block">
-            <h2>For DIGM 6074</h2>
+
+        <section>
+            <h2>Abstract</h2>
             <p>
-              A 4 track looper designed for live sound manipulation, non beat based music and sonic adventures
+                The Blooper4 is a 4-channel, asynchronous looper built for the Ableton Move using RNBO Takeover Mode. Designed for live sound manipulation, non-beat-based music, and sonic adventures, it expands the traditional looping paradigm through an interface built for constant, real-time manipulation.
             </p>
             <p>
-           </p>
-
-			
-	<body>		
-The Blooper4 is a 4 channel, asynchronous looper built for the Ableton Move using RNBO
-Takeover Mode. The central premise of a looper is endless repetition of audio material, the Blooper4
-works to expand that paradigm through an interface that allows constant manipulation of repeated mate-
-rial, including erasing segments of audio on 4 independent and asynchronous loopers allowing turning
-simple input sounds into interesting sonic worlds in real time performance. This device is designed to
-make tempo based looped material hard, with no sync or tempo setting between loops, instead its focus
-is on manipulating live recorded material towards more experimental sound design usage.
-
-	 <main class="body">
-        <section class="content-block">
-            <h2>Keywords</h2>		
-
-looper, Ableton Move, RNBO, sound design, glitch
-
-
-
-			[![Blooper4 in action](http://img.youtube.com/vi/YlCB45utcbyA/0.jpg)](http://www.youtube.com/watch?v=lCB45utcbyA "Blooper4")
-
-		
-			
- <main class="container">
-        <section class="content-block">
-            <h2>introduction</h2>
-			<body>
-There exists numerous audio looper pedals and plugins, from original tape based loops, a vast
-array of pedals and software like Ableton’s built in looper. Most recent designs are designed around
-beat based music for musicians working towards a one man band setup, where they perform a series of
-layered parts, synced together in tempo. Blooper returns to a more tape like format, with 4 asynchronous
-loopers with independent pitch and effect manipulations, repurposing its 32 polyphonic-aftertouch pads
-and rotary encoders into a dedicated tactile matrix. Rather than locking four tracks to a master BPM
-where every overdub aligns neatly on bar one, the patch operates in an asynchronous, ambient looping
-space inspired by physical tape loops and esoteric hardware.
-The Move provides an excellent hardware platform as a standalone unit that supplies battery
-power, a microphone and speaker, allowing portable creative work.
-
-       <section class="image-block">
-            <h2>Blooper4</h2>
-            <!-- Replace the src URL with your own image path (e.g., "images/photo.jpg") -->
-            <img src="files/Blooper4 pads.jpg" alt="Blooper4 controls">
-            <p class="caption">Blooper4 controls for performance</p>
-			 <img src="blob/gh-pages/blooper4%20pads.jpg" alt="for the Ableton Move"
-        </section>
-    </main>
-<body>
-
-	
-The introduction of Takeover Mode for Ableton’s Move in 2026 offers the opportunity to port Max
-and RNBO devices to the Move hardware. Blooper4 builds a portable looping device with sound design
-options in a format that allows the user a single device to perform and create complex sonic worlds. To
-date there are two RNBO loopers ported to the Move, RNBO looper and Async Tracker, with the first a
-beat based model and the second a prototype towards a similar asynchronous model.
-The goal with Blooper4 was to create a live performance, sound design based, 4 track looper
-using the Ableton Move as platform. The one element that makes loopers useful musically also makes
-them musically problematic. The idea of exact repetition of musical phrases turns their material into
-background processing in the mind (Vuust xxx). This makes them suitable for support for solo performers
-but more problematic for longer work. Designed with the ability to not only overdub onto loops but also
-to spot erase elements of loops, control the pitch, add effects and mix all 4 tracks.
-
+                By allowing performers to overdub and spot-erase segments of audio across four independent loopers, simple input sounds can be transformed into evolving sonic worlds on the fly. With no master sync or tempo locking between tracks, this device intentionally resists rigid beat-based repetition in favor of experimental sound design.
+            </p>
+            <ul class="keywords-list">
+                <li>looper</li>
+                <li>Ableton Move</li>
+                <li>RNBO</li>
+                <li>sound design</li>
+                <li>glitch</li>
+            </ul>
         </section>
 
-        <section class="image-block">
-            <h2>Blooper4</h2>
-            <!-- Replace the src URL with your own image path (e.g., "images/photo.jpg") -->
-            <img src="files/Move buttons.jpg" alt="Blooper4 controls">
-            <p class="caption">Blooper4 controls for performance</p>
-			 <img src="blob/gh-pages/Blooper4.jpg" alt="for the Ableton Move"
+        <section>
+            <h2>Demo Video</h2>
+            <a class="video-link" href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+                <img src="https://youtube.com" alt="Blooper4 in action on YouTube">
+                <div class="video-banner">
+                    <span>▶ Watch Blooper4 in Action on YouTube</span>
+                    <span>External Link &nearr;</span>
+                </div>
+            </a>
         </section>
+
+        <section>
+            <h2>Hardware &amp; Control Matrix</h2>
+            <div class="image-grid">
+                <figure>
+                    <img src="files/Blooper4 pads.jpg" alt="Blooper4 pad layout on Ableton Move">
+                    <figcaption>Blooper4 32-pad performance matrix</figcaption>
+                </figure>
+                <figure>
+                    <img src="files/Move buttons.jpg" alt="Ableton Move buttons and encoders mapped to Blooper4">
+                    <figcaption>Move buttons and rotary encoder controls</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Introduction</h2>
+            <p>
+                Numerous audio looper pedals and plugins exist today, ranging from vintage tape-based machines to modern software like Ableton’s built-in Looper. Most contemporary designs focus on beat-based music for solo "one-man band" setups, where layered parts lock cleanly to a master tempo.
+            </p>
+            <p>
+                Blooper4 returns to a tape-inspired workflow, featuring four asynchronous loopers with independent pitch and effect manipulations. It repurposes the Ableton Move's 32 polyphonic-aftertouch pads and rotary encoders into a dedicated tactile matrix. Rather than snapping overdubs to bar one, the patch operates in an open, ambient looping space inspired by physical tape loops and esoteric hardware. The Move serves as an ideal standalone platform, offering built-in battery power, a microphone, and speakers for portable creative work.
+            </p>
+            <p>
+                The introduction of Takeover Mode for Ableton Move in 2026 opened the door to porting custom Max and RNBO devices directly onto the hardware. To date, two other RNBO loopers have been ported to the Move—<em>RNBO Looper</em> (a beat-based model) and <em>Async Tracker</em> (an early prototype for asynchronous looping).
+            </p>
+            <p>
+                The goal of Blooper4 is to provide a self-contained, sound-design-focused performance instrument. The very trait that makes traditional loopers useful—exact musical repetition—can quickly cause repeated phrases to fade into background processing in the listener's mind (Vuust), making standard loopers limiting for longer-form experimental work. Blooper4 solves this by letting performers continuously spot-erase loop segments, shift pitch, apply effects, and mix all four tracks dynamically.
+            </p>
+        </section>
+
     </main>
 
     <footer class="site-footer">
-        <p>&copy; 2026 My Website. All rights reserved.</p>
+        <p>&copy; 2026 Blooper4 &bull; Built for DIGM 6074</p>
     </footer>
 
-\section{Abstract}
-
-The Blooper4 is a 4 channel, asynchronous looper built for the Ableton Move using RNBO Takeover Mode. The central premise of a looper is endless repetition of audio material, the Blooper4 works to expand that paradigm through an interface that allows constant manipulation of repeated material, including erasing segments of audio on 4 independent and asynchronous loopers allowing turning simple input sounds into interesting sonic worlds in real time performance. This device is designed to make tempo based looped material hard, with no sync or tempo setting between loops, instead its focus is on manipulating live recorded material towards more experimental sound design usage.
-
-\section {keywords}looper, Ableton Move, RNBO, sound design, glitch
-
-\section {Introduction}
-
-There exists numerous audio looper pedals and plugins, from original tape based loops,  a vast array of pedals and software like Ableton's built in looper. Most recent designs are designed around beat based music for musicians working towards a one man band setup, where they perform a series of layered parts, synced together in tempo. Blooper returns to a more tape like format, with 4 asynchronous loopers with independent pitch and effect manipulations, repurposing its 32 polyphonic-aftertouch pads and rotary encoders into a dedicated tactile matrix. Rather than locking four tracks to a master BPM where every overdub aligns neatly on bar one, the patch operates in an asynchronous, ambient looping space inspired by physical tape loops and esoteric hardware.
-\hfill \break
-
-The Move provides an excellent hardware platform as a standalone unit that supplies battery power, a microphone and speaker, allowing portable creative work.
-\hfill \break
-
-The introduction of Takeover Mode for Ableton's Move in 2026 offers the opportunity to port Max and RNBO devices to the Move hardware. Blooper4 builds a portable looping device with sound design options in a format that allows the user a single device to perform and create complex sonic worlds. To date there are two RNBO loopers ported to the Move, RNBO looper and Async Tracker, with the first a beat based model and the second a prototype towards a similar asynchronous model. \hfill \break
-
-
-The goal with Blooper4 was to create a live performance, sound design based, 4 track looper using the Ableton Move as platform. The one element that makes loopers useful musically also makes them musically problematic. The idea of exact repetition of musical phrases turns their material into background processing in the mind (Vuust xxx). This makes them suitable for support for solo performers but more problematic for longer work.  Designed with the ability to not only overdub onto loops but also to spot erase elements of loops, control the pitch, add effects and mix all 4 tracks.
-
-
-
-\section {Ableton Move specs}
-1.2 Hardware Overview
-
-\begin{itemize}
-    \item \ 32 velocity-sensitive, backlit soft silicone pads
-
-\item \ Touch-sensitive, clickable wheel
-\item \ 9 high-resolution, touch-sensitive encoders
-\item \ 16 backlit multifunctional buttons for sequencing and accessing secondary features
-\item \ 20 backlit buttons for accessing primary features such as \item \ navigation, recording or looping
-\item \ 1.3” white OLED display (128×64)
-\item \ Stereo line out (3.5 mm jack)
-\item \ Stereo line in (3.5 mm jack)
-\item \ Built-in microphone
-\item \ Built-in speaker
-\item \ Wi-Fi module
-\item \ Quad-core ARM Cortex-A72 processor with 2 GB RAM
-\item \ 64 GB built-in SD Card
-\item \ USB-A port
-\item \ USB-C port
-\item \ Rechargeable battery
-\end{itemize}
-
-\begin{figure}[h!]
-    \centering
-    \includegraphics[width=1\linewidth]{Blooper4.jpg}
-    \caption{Ableton Move with Blooper4 installed}
-    \label{fig:placeholder}
-\end{figure}
-
-When Ableton unveiled the Ableton Move in late 2024, the hardware was widely interpreted as the physical distillation of the grid based ethos. Compact, battery-powered, and strictly constrained to four tracks, 32 backlit silicone pads, and nine touch-sensitive rotary encoders, the Move was conceived as a high-velocity sketchbook for capturing musical ideas before they evaporate. Its stock operating system thrives on immediacy, offering Drift, Wavetable, a Drum Sampler, and a Melodic Sampler tethered to a tactile 16-step sequencer. Yet, beneath its minimalist anodized aluminum chassis sits a quad-core ARM Cortex-A72 processor and two gigabytes of RAM running a custom Linux environment. For experimental sound designers, ambient minimalists, and hardware hackers, that silicon represented an untapped canvas—one that would soon be hijacked by the arrival of RNBO Move Takeover.
-
-\section{Review of Similar works and devices}
-
-The history of looping musical devices is long and varied. From Musique Concrete to Terry Riley's tape loops, musicians and composers have long used the tools at hand to create looping devices. The advent of digital memory brought forth a generation of different looping devices from the 1990's.
-
-Many hardware loopers exist, primarily as effect pedals. The discontinued Lexicon JamMan, Gibson Echoplex Digital Pro, Electrix Repeater, and Looperlative LP1 are 19" rack units. The Boomerang  Phrase Sampler, DigiTech JamMan,[17] Boss RC-300 and the Electro-Harmonix 2880 are examples of popular pedals. 
-
-
-
-\subsection{software}
-
-
-Software loopers have been created as standalone programs, plugins and apps. It could be argued that Ableton Live itself started as a looper and its particular implementation of a looper plugin is in itself quite excellent. Everyday Looper, Loopy, Loopr Live Loop Composer are popular ones on iOS. They offer more creative options while providing ability to connect using the devices' cellular, bluetooth or wifi capabilities. They also offer connectivity to a very large range of audio and midi hardware that proprietary pedals don't usually offer.
-
-
-
-\subsection{Ableton Move}
-
-There are existing looping software options for the Ableton Move. Ableton includes a port of RNBO pedals, which includes a looper, with Takeover Mode. RNBO looper is another version of a beat based looper with 8 tracks of loops based on vertical implementation and tempo and time synced loopers. The Async Tracker is a prototyped 4 track looper designed to emulate tape loops. Both are great devices operating under different pardigms.
-
-\subsection{Design Goals}
-
-The goal was to create a standalone looper for sound design, as opposed to a device designed to create musical accompaniment. The two hardware options considered were a Daisy based device and the Ableton Move. The Move was chosen based on its built in technical specs along with its growing community of users. To build a daisy based unit would mean building a single specialized device or using a pre-existing Daisy board whose cost rivals the Move, if built to similar specs, but provides less power and flexibility. \hfill \break
-
-The programming of the looper itself borrows elements from Geoff Kaiser, RNBO looper pedals as well gen gigaverb and lores filter. Within the neuroscience model of Active Inference repetition is vital for predictive dopamine rewards but exact repetition turns sounds into background processing. This looper was designed to allow manipulation and control of the 4 separate loops to allow continuous change of looped textures and sounds to avoid this problem. Each loop has start/stop, variable pitch, tuned pitch settings, a reverb send, high pass filter, frequency shifter and saturation. Each loop can be restarted and reversed at will. An overdub function is also accompanied by an erase function, both with momentary switches that allow stutter or glitch type sonic manipulation.
-
-The lower row of step buttons provides stepped intervals that transpose the recorded audio by musical, steps, fifths and octaves. Because each track runs its own buffer without phase-locking to its neighbors, pitching Track 1 down an octave while accelerating Track 2 by a fifth causes their loop boundaries to drift apart immediately. Over the course of seconds, simple melodic motifs phase in and out of alignment, generating polyrhythmic clouds and harmonic collisions reminiscent of Brian Eno and Robert Fripp’s Frippertronics setups or William Basinski’s The Disintegration Loops.
-
-\begin{figure}[h!]
-    \centering
-    \includegraphics[width=1\linewidth]{blooper flow signal flow1.jpg}
-    \caption{signal flow}
-    \label{fig:placeholder}
-\end{figure}
-
-\subsection{Mappings}
-
-The Move offers numerous physical controls for sound manipulation. 32 velocity sensitive pads that register aftertouch, 8 rotary encoders, 4 bank selector switches with LED's and numerous switches that can be programmed through Takeover Mode. While most looper devices are geared towards foot control for record and playback, the Move is designed as a tabletop device, though it is possible to incorporate midi foot switching through the Move's midi in port. As such, it presents a unit with excellent hands on control for live performance. 
-
-
-\begin{figure}[h!]
-    \centering
-    \includegraphics[width=1\linewidth]{blooper4 pads.jpg}
-    \caption{interface}
-    \label{fig:placeholder}
-\end{figure}
-
-
-
-
-
-			
 </body>
 </html>
