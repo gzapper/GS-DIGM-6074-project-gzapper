@@ -170,5 +170,110 @@ to spot erase elements of loops, control the pitch, add effects and mix all 4 tr
     <footer class="site-footer">
         <p>&copy; 2026 My Website. All rights reserved.</p>
     </footer>
+
+\section{Abstract}
+
+The Blooper4 is a 4 channel, asynchronous looper built for the Ableton Move using RNBO Takeover Mode. The central premise of a looper is endless repetition of audio material, the Blooper4 works to expand that paradigm through an interface that allows constant manipulation of repeated material, including erasing segments of audio on 4 independent and asynchronous loopers allowing turning simple input sounds into interesting sonic worlds in real time performance. This device is designed to make tempo based looped material hard, with no sync or tempo setting between loops, instead its focus is on manipulating live recorded material towards more experimental sound design usage.
+
+\section {keywords}looper, Ableton Move, RNBO, sound design, glitch
+
+\section {Introduction}
+
+There exists numerous audio looper pedals and plugins, from original tape based loops,  a vast array of pedals and software like Ableton's built in looper. Most recent designs are designed around beat based music for musicians working towards a one man band setup, where they perform a series of layered parts, synced together in tempo. Blooper returns to a more tape like format, with 4 asynchronous loopers with independent pitch and effect manipulations, repurposing its 32 polyphonic-aftertouch pads and rotary encoders into a dedicated tactile matrix. Rather than locking four tracks to a master BPM where every overdub aligns neatly on bar one, the patch operates in an asynchronous, ambient looping space inspired by physical tape loops and esoteric hardware.
+\hfill \break
+
+The Move provides an excellent hardware platform as a standalone unit that supplies battery power, a microphone and speaker, allowing portable creative work.
+\hfill \break
+
+The introduction of Takeover Mode for Ableton's Move in 2026 offers the opportunity to port Max and RNBO devices to the Move hardware. Blooper4 builds a portable looping device with sound design options in a format that allows the user a single device to perform and create complex sonic worlds. To date there are two RNBO loopers ported to the Move, RNBO looper and Async Tracker, with the first a beat based model and the second a prototype towards a similar asynchronous model. \hfill \break
+
+
+The goal with Blooper4 was to create a live performance, sound design based, 4 track looper using the Ableton Move as platform. The one element that makes loopers useful musically also makes them musically problematic. The idea of exact repetition of musical phrases turns their material into background processing in the mind (Vuust xxx). This makes them suitable for support for solo performers but more problematic for longer work.  Designed with the ability to not only overdub onto loops but also to spot erase elements of loops, control the pitch, add effects and mix all 4 tracks.
+
+
+
+\section {Ableton Move specs}
+1.2 Hardware Overview
+
+\begin{itemize}
+    \item \ 32 velocity-sensitive, backlit soft silicone pads
+
+\item \ Touch-sensitive, clickable wheel
+\item \ 9 high-resolution, touch-sensitive encoders
+\item \ 16 backlit multifunctional buttons for sequencing and accessing secondary features
+\item \ 20 backlit buttons for accessing primary features such as \item \ navigation, recording or looping
+\item \ 1.3” white OLED display (128×64)
+\item \ Stereo line out (3.5 mm jack)
+\item \ Stereo line in (3.5 mm jack)
+\item \ Built-in microphone
+\item \ Built-in speaker
+\item \ Wi-Fi module
+\item \ Quad-core ARM Cortex-A72 processor with 2 GB RAM
+\item \ 64 GB built-in SD Card
+\item \ USB-A port
+\item \ USB-C port
+\item \ Rechargeable battery
+\end{itemize}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=1\linewidth]{Blooper4.jpg}
+    \caption{Ableton Move with Blooper4 installed}
+    \label{fig:placeholder}
+\end{figure}
+
+When Ableton unveiled the Ableton Move in late 2024, the hardware was widely interpreted as the physical distillation of the grid based ethos. Compact, battery-powered, and strictly constrained to four tracks, 32 backlit silicone pads, and nine touch-sensitive rotary encoders, the Move was conceived as a high-velocity sketchbook for capturing musical ideas before they evaporate. Its stock operating system thrives on immediacy, offering Drift, Wavetable, a Drum Sampler, and a Melodic Sampler tethered to a tactile 16-step sequencer. Yet, beneath its minimalist anodized aluminum chassis sits a quad-core ARM Cortex-A72 processor and two gigabytes of RAM running a custom Linux environment. For experimental sound designers, ambient minimalists, and hardware hackers, that silicon represented an untapped canvas—one that would soon be hijacked by the arrival of RNBO Move Takeover.
+
+\section{Review of Similar works and devices}
+
+The history of looping musical devices is long and varied. From Musique Concrete to Terry Riley's tape loops, musicians and composers have long used the tools at hand to create looping devices. The advent of digital memory brought forth a generation of different looping devices from the 1990's.
+
+Many hardware loopers exist, primarily as effect pedals. The discontinued Lexicon JamMan, Gibson Echoplex Digital Pro, Electrix Repeater, and Looperlative LP1 are 19" rack units. The Boomerang  Phrase Sampler, DigiTech JamMan,[17] Boss RC-300 and the Electro-Harmonix 2880 are examples of popular pedals. 
+
+
+
+\subsection{software}
+
+
+Software loopers have been created as standalone programs, plugins and apps. It could be argued that Ableton Live itself started as a looper and its particular implementation of a looper plugin is in itself quite excellent. Everyday Looper, Loopy, Loopr Live Loop Composer are popular ones on iOS. They offer more creative options while providing ability to connect using the devices' cellular, bluetooth or wifi capabilities. They also offer connectivity to a very large range of audio and midi hardware that proprietary pedals don't usually offer.
+
+
+
+\subsection{Ableton Move}
+
+There are existing looping software options for the Ableton Move. Ableton includes a port of RNBO pedals, which includes a looper, with Takeover Mode. RNBO looper is another version of a beat based looper with 8 tracks of loops based on vertical implementation and tempo and time synced loopers. The Async Tracker is a prototyped 4 track looper designed to emulate tape loops. Both are great devices operating under different pardigms.
+
+\subsection{Design Goals}
+
+The goal was to create a standalone looper for sound design, as opposed to a device designed to create musical accompaniment. The two hardware options considered were a Daisy based device and the Ableton Move. The Move was chosen based on its built in technical specs along with its growing community of users. To build a daisy based unit would mean building a single specialized device or using a pre-existing Daisy board whose cost rivals the Move, if built to similar specs, but provides less power and flexibility. \hfill \break
+
+The programming of the looper itself borrows elements from Geoff Kaiser, RNBO looper pedals as well gen gigaverb and lores filter. Within the neuroscience model of Active Inference repetition is vital for predictive dopamine rewards but exact repetition turns sounds into background processing. This looper was designed to allow manipulation and control of the 4 separate loops to allow continuous change of looped textures and sounds to avoid this problem. Each loop has start/stop, variable pitch, tuned pitch settings, a reverb send, high pass filter, frequency shifter and saturation. Each loop can be restarted and reversed at will. An overdub function is also accompanied by an erase function, both with momentary switches that allow stutter or glitch type sonic manipulation.
+
+The lower row of step buttons provides stepped intervals that transpose the recorded audio by musical, steps, fifths and octaves. Because each track runs its own buffer without phase-locking to its neighbors, pitching Track 1 down an octave while accelerating Track 2 by a fifth causes their loop boundaries to drift apart immediately. Over the course of seconds, simple melodic motifs phase in and out of alignment, generating polyrhythmic clouds and harmonic collisions reminiscent of Brian Eno and Robert Fripp’s Frippertronics setups or William Basinski’s The Disintegration Loops.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=1\linewidth]{blooper flow signal flow1.jpg}
+    \caption{signal flow}
+    \label{fig:placeholder}
+\end{figure}
+
+\subsection{Mappings}
+
+The Move offers numerous physical controls for sound manipulation. 32 velocity sensitive pads that register aftertouch, 8 rotary encoders, 4 bank selector switches with LED's and numerous switches that can be programmed through Takeover Mode. While most looper devices are geared towards foot control for record and playback, the Move is designed as a tabletop device, though it is possible to incorporate midi foot switching through the Move's midi in port. As such, it presents a unit with excellent hands on control for live performance. 
+
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=1\linewidth]{blooper4 pads.jpg}
+    \caption{interface}
+    \label{fig:placeholder}
+\end{figure}
+
+
+
+
+
+			
 </body>
 </html>
